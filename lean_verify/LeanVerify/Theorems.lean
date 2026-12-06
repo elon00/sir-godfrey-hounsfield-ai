@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms sir_godfrey_hounsfield_ai_curve_price_nonzero
+#print axioms sir_godfrey_hounsfield_ai_unauthorized_disburse_rejected
+#print axioms sir_godfrey_hounsfield_ai_over_reserve_disburse_rejected
+#print axioms sir_godfrey_hounsfield_ai_disburse_conserves_reserve
+end LeanVerify
